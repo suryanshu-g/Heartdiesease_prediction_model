@@ -1,0 +1,33 @@
+artifact_path: file:C:/Users/acer/Desktop/Heartdiseaseproject/mlruns/1/models/m-f38f0cb4915c43b485dceaa7deb7b56c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.11.1
+model_id: m-f38f0cb4915c43b485dceaa7deb7b56c
+model_size_bytes: 416002
+model_uuid: m-f38f0cb4915c43b485dceaa7deb7b56c
+prompts: null
+run_id: 17164b4682d149f3a4dca278109fb9dc
+saved_input_example_info:
+  artifact_path: input_example.json
+  serving_input_path: serving_input_example.json
+  type: ndarray
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 8]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-04-14 19:58:23.000311'
